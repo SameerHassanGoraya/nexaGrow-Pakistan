@@ -1,0 +1,64 @@
+{
+  "testimonials": [
+    {
+      "id": 1,
+      "business": "Cafe Gulberg",
+      "owner": "Ahmed Khan",
+      "location": "Lahore",
+      "industry": "Restaurant",
+      "rating": 5,
+      "quote": "NexaGrow transformed our social media presence completely. Within a month, our Instagram inquiries tripled and we're now fully booked on weekends!",
+      "result": "3x Instagram inquiries"
+    },
+    {
+      "id": 2,
+      "business": "Smile Dental Clinic",
+      "owner": "Dr. Sarah Ahmed",
+      "location": "Karachi",
+      "industry": "Healthcare",
+      "rating": 5,
+      "quote": "The WhatsApp automation saved us 15 hours every month. Our patients love the instant booking confirmations and reminders. Highly recommended!",
+      "result": "40% more appointments"
+    },
+    {
+      "id": 3,
+      "business": "Zara's Boutique",
+      "owner": "Zara Malik",
+      "location": "Faisalabad",
+      "industry": "Fashion",
+      "rating": 5,
+      "quote": "Finally, an agency that understands ROI! Every rupee we spend on ads now brings 5 rupees back. The AI targeting is incredibly precise.",
+      "result": "5x ROAS achieved"
+    },
+    {
+      "id": 4,
+      "business": "Alpha Academy",
+      "owner": "Prof. Imran Hussain",
+      "location": "Islamabad",
+      "industry": "Education",
+      "rating": 5,
+      "quote": "We got 120 qualified leads in just 45 days. The WhatsApp follow-up automation converted 35 of them into enrollments. Best investment ever!",
+      "result": "35 new enrollments"
+    },
+    {
+      "id": 5,
+      "business": "Royal Salon",
+      "owner": "Fatima Zahra",
+      "location": "Rawalpindi",
+      "industry": "Beauty",
+      "rating": 5,
+      "quote": "Sameer and his team are true professionals. They understand the Pakistani market and create content that resonates with our local audience.",
+      "result": "2.5x booking increase"
+    },
+    {
+      "id": 6,
+      "business": "TechFix Mobile",
+      "owner": "Bilal Hassan",
+      "location": "Multan",
+      "industry": "Services",
+      "rating": 5,
+      "quote": "As a small repair shop, I never thought I could compete online. NexaGrow proved me wrong. Now customers find me on Google every day!",
+      "result": "Daily Google leads"
+    }
+  ]
+}

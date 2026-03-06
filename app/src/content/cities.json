@@ -1,0 +1,42 @@
+{
+  "provinces": [
+    {
+      "name": "Punjab",
+      "cities": ["Lahore", "Faisalabad", "Multan", "Gujranwala", "Sialkot", "Rawalpindi"]
+    },
+    {
+      "name": "Sindh",
+      "cities": ["Karachi", "Hyderabad", "Sukkur"]
+    },
+    {
+      "name": "KPK",
+      "cities": ["Peshawar", "Abbottabad", "Mardan"]
+    },
+    {
+      "name": "Balochistan",
+      "cities": ["Quetta"]
+    },
+    {
+      "name": "Islamabad",
+      "cities": ["Islamabad Capital Territory"]
+    }
+  ],
+  "tier1": ["Lahore", "Karachi", "Islamabad", "Rawalpindi"],
+  "tier2": ["Faisalabad", "Multan", "Peshawar", "Quetta", "Sialkot", "Gujranwala", "Hyderabad"],
+  "allCities": [
+    "Lahore",
+    "Karachi",
+    "Islamabad",
+    "Rawalpindi",
+    "Faisalabad",
+    "Multan",
+    "Peshawar",
+    "Quetta",
+    "Sialkot",
+    "Gujranwala",
+    "Hyderabad",
+    "Sukkur",
+    "Abbottabad",
+    "Mardan"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "NexaGrow Pakistan",
+  "tagline": "AI-Powered Growth. Real Results for Pakistani Businesses.",
+  "mission": "To empower SMEs across Pakistan with enterprise-grade digital marketing, automation, and AI tools — without the cost of a full in-house team.",
+  "vision": "Become Pakistan's most trusted AI-driven growth partner for 2,000+ SMEs by 2027.",
+  "founder": {
+    "name": "Sameer Hassan",
+    "title": "Founder & CEO",
+    "background": "AI Software Developer & Cloud/DevOps Engineer | BS Software Engineering, University of Management and Technology (UMT), Lahore",
+    "location": "Gujranwala, Pakistan",
+    "philosophy": "Simplicity, reproducibility, clarity, professionalism, quality, and attention to detail",
+    "bio": "NexaGrow Pakistan is founded by Sameer Hassan, an AI Software Developer and Cloud Engineer from UMT Lahore. With deep expertise in automation, machine learning, and scalable systems, Sameer helps Pakistani SMEs from Karachi to Peshawar compete with big brands — using smart technology, not big budgets. His approach: data-driven, transparent, culturally aware, and obsessed with your ROI.",
+    "social": {
+      "instagram": "https://www.instagram.com/sameerhassan2005/",
+      "github": "https://github.com/SameerHassanGoraya",
+      "linkedin": "https://www.linkedin.com/in/sameer-hassan-mubashar-shahzad-1015a429a"
+    }
+  },
+  "contact": {
+    "email": "sameerhassangoraya@gmail.com",
+    "phone": "+92 343 1293252",
+    "whatsapp": "https://wa.me/923431293252"
+  },
+  "trustBadges": [
+    "UMT-Certified Founder",
+    "AI & Cloud Expert",
+    "Serving 50+ Cities Across Pakistan",
+    "100% Transparent Reporting"
+  ],
+  "paymentMethods": [
+    {
+      "name": "JazzCash",
+      "icon": "Phone"
+    },
+    {
+      "name": "EasyPaisa",
+      "icon": "Wallet"
+    },
+    {
+      "name": "Bank Transfer",
+      "icon": "Building2"
+    },
+    {
+      "name": "Credit/Debit Card",
+      "icon": "CreditCard"
+    }
+  ]
+}

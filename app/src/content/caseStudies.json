@@ -1,0 +1,79 @@
+{
+  "caseStudies": [
+    {
+      "id": 1,
+      "business": "Cafe Gulberg",
+      "location": "Lahore",
+      "industry": "Restaurant",
+      "icon": "UtensilsCrossed",
+      "challenge": "Low footfall and inconsistent social media presence",
+      "solution": "AI content calendar + geo-targeted Meta ads",
+      "results": [
+        "+210% profile visits",
+        "+85% reservation inquiries",
+        "3x Instagram inquiries in 30 days"
+      ],
+      "color": "from-orange-500 to-red-500"
+    },
+    {
+      "id": 2,
+      "business": "Smile Dental",
+      "location": "Karachi",
+      "industry": "Healthcare",
+      "icon": "Stethoscope",
+      "challenge": "Missed calls and no automated booking system",
+      "solution": "WhatsApp Business API + auto-reminder flow",
+      "results": [
+        "40% increase in confirmed appointments",
+        "15 hrs/month saved on admin tasks",
+        "Zero missed appointment calls"
+      ],
+      "color": "from-blue-500 to-cyan-500"
+    },
+    {
+      "id": 3,
+      "business": "Zara's Boutique",
+      "location": "Faisalabad",
+      "industry": "Fashion",
+      "icon": "ShoppingBag",
+      "challenge": "Wasted ad spend with poor targeting",
+      "solution": "AI audience segmentation + dynamic creatives",
+      "results": [
+        "5x ROAS on Meta Ads",
+        "PKR 5 return for every PKR 1 spent",
+        "3x increase in online orders"
+      ],
+      "color": "from-pink-500 to-rose-500"
+    },
+    {
+      "id": 4,
+      "business": "Alpha Academy",
+      "location": "Islamabad",
+      "industry": "Education",
+      "icon": "GraduationCap",
+      "challenge": "Low visibility among parents and students",
+      "solution": "Facebook Lead Ads + WhatsApp follow-up automation",
+      "results": [
+        "120+ qualified leads in 45 days",
+        "35 new student enrollments",
+        "2x increase in inquiries"
+      ],
+      "color": "from-green-500 to-emerald-500"
+    },
+    {
+      "id": 5,
+      "business": "Handicrafts Quetta",
+      "location": "Quetta",
+      "industry": "E-commerce",
+      "icon": "Package",
+      "challenge": "No digital presence, limited to local market",
+      "solution": "Instagram shop setup + AI content + shipping guidance",
+      "results": [
+        "First PKR 50,000 in online sales",
+        "Nationwide customer reach",
+        "60 days to first revenue"
+      ],
+      "color": "from-purple-500 to-violet-500"
+    }
+  ]
+}

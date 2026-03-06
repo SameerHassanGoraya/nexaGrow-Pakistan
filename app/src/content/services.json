@@ -1,0 +1,88 @@
+{
+  "services": [
+    {
+      "id": "social-media",
+      "icon": "Smartphone",
+      "title": "Social Media Management",
+      "description": "AI-generated captions and reels, content calendar, engagement strategy, and monthly analytics in Urdu/English.",
+      "features": [
+        "AI-generated captions & reels",
+        "Content calendar & scheduling",
+        "Engagement strategy & monitoring",
+        "Monthly analytics & reporting"
+      ],
+      "price": "PKR 25,000/month",
+      "popular": false
+    },
+    {
+      "id": "whatsapp-automation",
+      "icon": "MessageCircle",
+      "title": "WhatsApp Business Automation",
+      "description": "Auto-replies, order booking flow, appointment reminders, and catalog integration with JazzCash/EasyPaisa.",
+      "features": [
+        "Smart auto-replies & FAQs",
+        "Order booking flow automation",
+        "Appointment reminders",
+        "JazzCash/EasyPaisa integration"
+      ],
+      "price": "PKR 15,000 setup + PKR 5k/month",
+      "popular": false
+    },
+    {
+      "id": "ai-chatbots",
+      "icon": "Bot",
+      "title": "AI Chatbots for Web/FB",
+      "description": "Lead qualification, FAQ automation, 24/7 customer support with Urdu + English NLP capabilities.",
+      "features": [
+        "Lead qualification automation",
+        "FAQ & support automation",
+        "24/7 customer support",
+        "Human handoff when needed"
+      ],
+      "price": "PKR 20,000 setup",
+      "popular": false
+    },
+    {
+      "id": "google-meta-ads",
+      "icon": "Target",
+      "title": "Google & Meta Ads",
+      "description": "Audience research, ad creatives, A/B testing, conversion tracking with Pakistan geo-targeting.",
+      "features": [
+        "Audience research & targeting",
+        "Ad creatives & A/B testing",
+        "Conversion tracking",
+        "Weekly optimization & reporting"
+      ],
+      "price": "PKR 30,000/month + ad spend",
+      "popular": true
+    },
+    {
+      "id": "growth-reports",
+      "icon": "BarChart3",
+      "title": "Automated Growth Reports",
+      "description": "Custom dashboards, ROI tracking, competitor analysis with AI-generated PDF/WhatsApp delivery.",
+      "features": [
+        "Custom analytics dashboards",
+        "ROI tracking & insights",
+        "Competitor analysis",
+        "PDF/WhatsApp report delivery"
+      ],
+      "price": "Included in retainers",
+      "popular": false
+    },
+    {
+      "id": "video-production",
+      "icon": "Video",
+      "title": "Short-Form Video Production",
+      "description": "AI-assisted scriptwriting and editing guidance for TikTok/Reels with remote collaboration.",
+      "features": [
+        "AI-assisted scriptwriting",
+        "Editing guidance & direction",
+        "TikTok/Reels optimization",
+        "Remote collaboration via Drive"
+      ],
+      "price": "PKR 10,000/video or bundled",
+      "popular": false
+    }
+  ]
+}

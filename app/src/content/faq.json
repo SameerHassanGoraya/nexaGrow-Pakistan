@@ -1,0 +1,44 @@
+{
+  "faqs": [
+    {
+      "id": 1,
+      "question": "Do you work with businesses outside Lahore?",
+      "answer": "Absolutely! We serve clients remotely across all of Pakistan — from Karachi to Peshawar, Quetta to Islamabad. All services are delivered via WhatsApp, Zoom, and cloud tools with no travel fees."
+    },
+    {
+      "id": 2,
+      "question": "What if I'm not tech-savvy?",
+      "answer": "We handle everything technical for you. You just need to approve content and receive results. Our team explains everything in simple terms, and we provide training for any tools you'll use."
+    },
+    {
+      "id": 3,
+      "question": "Do you create content in Urdu?",
+      "answer": "Yes! Our AI generates bilingual (Urdu/English) content tailored to your audience. We understand cultural nuances and create content that resonates with Pakistani consumers."
+    },
+    {
+      "id": 4,
+      "question": "How do you track ROI for my business?",
+      "answer": "We provide custom dashboards showing leads, sales, WhatsApp inquiries, and cost-per-acquisition — all in plain language (or Urdu if preferred). You'll see exactly what you're getting for your investment."
+    },
+    {
+      "id": 5,
+      "question": "Can I pay via JazzCash/EasyPaisa?",
+      "answer": "Absolutely! We accept all major Pakistani payment methods including JazzCash, EasyPaisa, bank transfers (HBL, UBL, Meezan, Askari), and credit/debit cards."
+    },
+    {
+      "id": 6,
+      "question": "What if I'm not happy with results?",
+      "answer": "We offer a 30-day satisfaction guarantee. If you're not seeing results, we'll refine our strategy at no extra cost or refund that month's fee. We're confident in our ability to deliver."
+    },
+    {
+      "id": 7,
+      "question": "How long does it take to see results?",
+      "answer": "Most clients see initial improvements within 2-4 weeks. Social media growth typically shows in 30 days, while ad campaigns can generate leads within days of launch."
+    },
+    {
+      "id": 8,
+      "question": "Do you require long-term contracts?",
+      "answer": "No long-term lock-ins! Our services are month-to-month. We believe in earning your business every month through results, not contracts."
+    }
+  ]
+}

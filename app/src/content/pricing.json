@@ -1,0 +1,73 @@
+{
+  "packages": [
+    {
+      "id": "starter",
+      "name": "Starter Grow",
+      "price": "PKR 25,000",
+      "period": "/month",
+      "description": "Perfect for small businesses starting their digital journey",
+      "features": [
+        "1 Platform Management (IG or FB)",
+        "12 AI-Generated Posts/Month",
+        "English or Urdu Content",
+        "Basic Engagement Monitoring",
+        "Monthly PDF Report",
+        "WhatsApp Support (10AM–10PM PKT)"
+      ],
+      "notIncluded": [
+        "WhatsApp Automation",
+        "Google/Meta Ads",
+        "Live Dashboard",
+        "Priority Support"
+      ],
+      "popular": false,
+      "cta": "Get Started"
+    },
+    {
+      "id": "pro",
+      "name": "Pro Scale",
+      "price": "PKR 55,000",
+      "period": "/month",
+      "description": "Most popular choice for growing businesses",
+      "features": [
+        "2 Platforms (IG + FB/TikTok)",
+        "20 AI Posts + 4 Reels/Month",
+        "WhatsApp Automation Setup",
+        "Google/Meta Ads Management",
+        "Bi-Weekly Strategy Call",
+        "Live Dashboard Access",
+        "Priority Support"
+      ],
+      "notIncluded": [
+        "Full-Channel Management",
+        "Advanced CRM Integration"
+      ],
+      "popular": true,
+      "cta": "Start Growing"
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise Dominance",
+      "price": "PKR 100,000",
+      "period": "/month",
+      "description": "Complete solution for established businesses",
+      "features": [
+        "Full-Channel Management (All Platforms)",
+        "Unlimited AI Content + Human Review",
+        "Advanced Chatbot + CRM Integration",
+        "Dedicated Account Manager",
+        "Weekly Optimization + Quarterly Workshop",
+        "Custom API Integrations",
+        "Multi-Location Support"
+      ],
+      "notIncluded": [],
+      "popular": false,
+      "cta": "Contact Us"
+    }
+  ],
+  "notes": [
+    "Special rates available for Tier-2/3 cities — contact us for custom quotes",
+    "No Long-Term Lock-in • 30-Day Results Guarantee",
+    "JazzCash/EasyPaisa Accepted"
+  ]
+}
